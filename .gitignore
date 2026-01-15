@@ -126,10 +126,6 @@ dmypy.json
 models/*.pkl
 models/*.h5
 models/*.joblib
-data/*.csv
-data/*.json
-docs/*.png
-docs/*.pdf
 *.DS_Store
 
 # IDE
